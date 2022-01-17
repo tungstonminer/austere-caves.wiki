@@ -17,3 +17,4 @@
 
 ### Related Wikis
 
+* [Minecraft](https://minecraft.fandom.com/wiki/Minecraft_Wiki)
