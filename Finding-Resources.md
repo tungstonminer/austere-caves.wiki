@@ -1,1 +1,3 @@
-TBD
+For the most part, you will find resources where they should be for vanilla Minecraft.  However, version 1.18 completely changed [ore generation](https://minecraft.fandom.com/wiki/Ore), so if you're used to older versions of Minecraft, you won't find things where you're accustomed to.  Here's a chart which will help:
+
+![Minecraft 1.18 ore distribution chart](https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e3/1-18-ore-distribution.jpg/revision/latest/scale-to-width-down/1000?cb=20211130163210)
