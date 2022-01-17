@@ -1,1 +1,1 @@
-TBD
+This modpack strives to stick to vanilla Minecraft as closely as possible, so there are no compatibility issues to note.
