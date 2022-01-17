@@ -20,16 +20,16 @@ The second option is to use the default Minecraft launcher from Mojang / Microso
 2. Click on the "Installations" tab.
 3. Click the "New Installation" button.
 4. Configure the new installation:
-  * Name: "Istari"
-  * Version: "1.7.10"
+  * Name: "French Vanilla"
+  * Version: "1.18.1"
   * Leave the other settings alone
   * Click the gray "Browse" button and take note of 
   * Click the green "Create" button when finished.
-5. Hover over the "Istari" installation, and click the green "Play" button
+5. Hover over the "French Vanilla" installation, and click the green "Play" button
 6. Quit the game.  This was just to download the necessary files.
 7. Click the "folder" button next to the "Play" button.
-8. Download the [modpack from GitHub](https://github.com/tungstonminer/istari/archive/refs/heads/master.zip)
-9. Unpack the contents of the ZIP file you downloaded into your new installation directory.  Make sure the `mods`, `config`, `scripts`, etc. directories are in the top level.
+8. Download the [modpack from GitHub](https://github.com/tungstonminer/french-vanilla/archive/refs/heads/master.zip)
+9. Unpack the contents of the ZIP file you downloaded into your new installation directory.  Make sure the `mods`, `config`, `defaultconfig`, `resourcepacks`, `scripts`, etc. directories are in the top level.
 10. Run the `forge...installer...jar` and install the client files.  Quit the installer when finished.
 11. Restart the Minecraft app.
 12. Return to the "Installations" tab, and click the "Istari" installation.  
