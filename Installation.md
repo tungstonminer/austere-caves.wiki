@@ -5,7 +5,7 @@ You have two options for playing this modpack.  The first—and by far the easie
 1. Download the launcher from [CurseForge](https://download.curseforge.com/)
 2. Select "Minecraft" on the "Choose a Game" screen.
 3. Click into the "Search for modpacks" box at the top of the screen.
-4. Enter "istari" and press enter.
+4. Enter "french vanilla" and press enter.
 5. Click the orange "Install" button next to the "Istari" modpack by "TungstonMiner".
 6. Click the orange "Play" button once installation is finished.
 
