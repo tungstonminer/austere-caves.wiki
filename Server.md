@@ -1,6 +1,6 @@
 To join the official French Vanilla server, follow [these installation instructions](Installation), open an issue on this repo and request to be added to the whitelist.  Among other things, you will be asked to provide your own paraphrased version of the server rules:
 
-1. Do not attack other players
+1. Do not attack other players uninvited.
 2. Do not disturb other player's creations, or build near them without permission.
 3. Do not tear up the landscape without making something better from it.
 
