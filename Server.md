@@ -8,4 +8,4 @@ An admin will add you to the whitelist, and close your issue after welcoming you
 information you'll need to connect.  You're also strongly encouraged to join our [Discord
 channel](https://discord.gg/ycgJn4thPS) to chat with other players, see announcements about the server, etc.
 
-### [Apply Here](https://github.com/tungstonminer/istari/issues/new)
+### [Apply Here](https://github.com/tungstonminer/french-vanilla/issues/new?assignees=GnarlyOldGuy&labels=&template=server-access-request.md&title=Server+Access+Request)
