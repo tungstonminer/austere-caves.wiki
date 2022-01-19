@@ -27,11 +27,12 @@ This modpack aims to give the player a slightly nicer version of the vanilla gam
 
 ### New Items
 
-* [Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits) — create 1/16th-scale blocks
 * [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked) — get an extra 18 inventory slots by making a backpack
 * [Blocky Stone Doors](https://www.curseforge.com/minecraft/mc-mods/blocky-doors) — create "invisible" doors which exactly match various stone blocks
+* [Chisels & Bits](https://www.curseforge.com/minecraft/mc-mods/chisels-bits) — create 1/16th-scale blocks
 * [Chunk Loaders](https://www.curseforge.com/minecraft/mc-mods/chunk-loaders) — blocks to keep parts of the world active when you're not around
 * [Copper Equipment](https://www.curseforge.com/minecraft/mc-mods/copper-equipment-forge) — make cheap versions of standard equipment from copper
+* [Death Compass](https://www.curseforge.com/minecraft/mc-mods/death-compass) — get a compass to your grave when you die
 * [Sleeping Bags](https://www.curseforge.com/minecraft/mc-mods/sleeping-bags) — pass the night without placing a bed or changing your spawn point
 * [Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers) — convenient alternate storage with single-item cubbies
 * [Tiny Gates](https://www.curseforge.com/minecraft/mc-mods/tiny-gates) — create tiny redstone gates which fit in a single block
@@ -39,16 +40,19 @@ This modpack aims to give the player a slightly nicer version of the vanilla gam
 
 ### Game Mechanics & UI Improvements
 
-* [GraveStone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) — your items are safe in a grave when you die, and an obituary leads you to it
 * [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) — pick up and carry chests, barrels, and small animals
+* [GraveStone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) — your items are safe in a grave when you die, and an obituary leads you to it
 * [Inventory Sorter](https://www.curseforge.com/minecraft/mc-mods/inventory-sorter) — press a button to tidy up any inventory you're hovering over
+* [HT's TreeChop](https://www.curseforge.com/minecraft/mc-mods/treechop) — chop down tall trees by progressively cutting through them
 * [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs) — only break the slab you're pointing at (never both together)
 * [Light Overlay](https://www.curseforge.com/minecraft/mc-mods/light-overlay) — press a button to see where there is dangerously low light levels
 * [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) — move items around in your inventory more easily
+* [Sit](https://www.curseforge.com/minecraft/mc-mods/sit) — players can sit on slabs and stairs
 
 ### Admin Tools
 
-* [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) — write scripts to adjust content in the game
 * [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) — clump XP orbs together for better server performance
 * [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) — easily adjust mod config settings in-game
+* [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) — write scripts to adjust content in the game
 * [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options) — include default keybindings, servers, etc. in a modpack
+* [FerriteCore](https://www.curseforge.com/minecraft/mc-mods/ferritecore) — dramatically reduce the memory usage of the server
