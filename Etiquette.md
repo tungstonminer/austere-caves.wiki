@@ -15,7 +15,7 @@ If you have any kind of grievance with another player, please try to settle it m
 **Mark your territory using Area Signs**
 
 If you place a sign with the text `[Area] <radius>` on it, other players will see a visible announcement when they enter that area.  All villages will have such signs automatically.  If you include any text below the `[Area]...` line, that will become the *name* of the area. 
- Any place you are using should be clearly marked with your name to avoid confusion.
+ Any place you are using should be clearly marked with your name to avoid confusion.  Be sure to include your name somewhere in the label so other players know who has claimed that space.
 
 *NOTE: These can be a little buggy, so if you don't see an annoucement about entering your new area immediately after you finish placing your sign, break it and try again.  I've see it take up to 5 tries to actually work.*
 
