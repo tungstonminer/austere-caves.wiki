@@ -12,6 +12,11 @@ Be sensitive to other players who don't feel like chatting.  Some people come to
 
 If you have any kind of grievance with another player, please try to settle it maturely with them in game.  If you feel that effort is not working, take it up by private message with a Moderator on the Discord channel.  Do not attack or grief another player because you feel annoyed with them: that is a violation of server rules and is grounds for banning.
 
+**Mark your territory using Area Signs**
+
+If you place a sign with the text `[Area] <radius>` on it, other players will see a visible announcement when they enter that area.  All villages will have such signs automatically.  If you include any text below the `[Area]...` line, that will become the *name* of the area. 
+ Any place you are using should be clearly marked with your name to avoid confusion.
+
 **Settle down near a waystone.**
 
 It is very convenient to locate yourself near a [waystone](https://www.curseforge.com/minecraft/mc-mods/waystones).  They can be found randomly throughout the overworld, as well as in villages. 
